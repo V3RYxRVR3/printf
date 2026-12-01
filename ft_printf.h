@@ -6,7 +6,7 @@
 /*   By: sofdomin <sofdomin@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 11:57:11 by sofdomin          #+#    #+#             */
-/*   Updated: 2026/12/01 14:49:52 by sofdomin         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:51:58 by sofdomin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,5 +22,6 @@ int ft_printf(const char *format, ...);
 int	ft_print_char(int c);
 int ft_print_str(char *s);
 int	ft_print_nbr(int n);
+int	ft_print_unsigned(unsigned int n);
 
 #endif
