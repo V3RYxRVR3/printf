@@ -6,8 +6,10 @@
 /*   By: sofdomin <sofdomin@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 14:58:57 by sofdomin          #+#    #+#             */
-/*   Updated: 2026/12/01 14:59:12 by sofdomin         ###   ########.fr       */
+/*   Updated: 2026/12/01 15:47:35 by sofdomin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
+
+int	ft_print_hex
