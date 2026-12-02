@@ -26,7 +26,7 @@ static int	write_hex_digit(int rem, int uppercase)
 	char	c;
 
 	c = hex_digit(rem, uppercase);
-	ft_print_char(c);
+	return (ft_print_char(c));
 }
 
 int	ft_print_hex(unsigned long	n, int	uppercase)
@@ -44,5 +44,5 @@ int	ft_print_hex(unsigned long	n, int	uppercase)
 	written = write_hex_digit(n % 16, uppercase);
 	if (written < 0)
 		return (-1);
-	return(counter + written);
+	return (counter + written);
 }
