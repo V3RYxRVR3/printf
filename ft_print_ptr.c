@@ -1,3 +1,5 @@
+#include "ft_printf.h"
+
 int ft_print_ptr(void *ptr)
 {
     unsigned long addr;
