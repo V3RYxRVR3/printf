@@ -6,7 +6,7 @@
 /*   By: sofdomin <sofdomin@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 14:13:31 by sofdomin          #+#    #+#             */
-/*   Updated: 2026/12/01 14:49:36 by sofdomin         ###   ########.fr       */
+/*   Updated: 2026/12/02 14:59:48 by sofdomin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,10 @@
 int	ft_print_nbr(int n)
 {
 	int		ret;
-	int		count;
+	int		counter;
 	long	numb;
 
-	count = 0;
+	counter = 0;
 	numb = n;
 	if (numb < 0)
 	{
