@@ -6,7 +6,7 @@
 /*   By: sofdomin <sofdomin@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 14:58:39 by sofdomin          #+#    #+#             */
-/*   Updated: 2026/12/01 15:43:37 by sofdomin         ###   ########.fr       */
+/*   Updated: 2026/12/03 12:27:52 by sofdomin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	ft_print_unsigned(unsigned int n)
 {
-	int		counter;
+	int	counter;
 
 	counter = 0;
 	if (n >= 10)
@@ -28,3 +28,4 @@ int	ft_print_unsigned(unsigned int n)
 	counter++;
 	return (counter);
 }
+
